@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تمرین من</title>
+    <style>
+        /* بکگراند رنگی برای کل صفحه */
+        body {
+            background-color: lightblue; 
+            font-family: Tahoma;
+        }
+
+        /* فونت رنگی برای عنوان‌ها */
+        h2 {
+            color: darkred;
+        }
+
+        /* رنگ آمیزی جدول */
+        table {
+            border: 1px solid black;
+            background-color: white;
+        }
+        th {
+            background-color: yellow;
+        }
+        td, th {
+            border: 1px solid black;
+            padding: 5px;
+        }
+
+        /* کمی استایل برای فرم */
+        input {
+            border: 1px solid gray;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>جدول مشخصات</h2>
+    <table>
+        <tr>
+            <th>نام</th>
+            <th>نام خانوادگی</th>
+            <th>سن</th>
+        </tr>
+        <tr>
+            <td>علی</td>
+            <td>احمدی</td>
+            <td>۲۰</td>
+        </tr>
+        <tr>
+            <td>سارا</td>
+            <td>محمدی</td>
+            <td>۲۲</td>
+        </tr>
+    </table>
+
+    <br>
+
+    <h2>فرم ثبت نام</h2>
+    <form>
+        <label>نام:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>شماره تلفن:</label><br>
+        <input type="tel" name="phone"><br><br>
+
+        <input type="submit" value="ارسال">
+    </form>
+
+</body>
+</html>
